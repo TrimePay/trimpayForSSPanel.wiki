@@ -31,6 +31,7 @@
    })->add(new Auth());
    $app->group('/payment', function () {
        $this->post('/notify', 'App\Services\Payment:notify');
+       $this->post('/status', 'App\Services\Payment:getStatus');
    });
    ```
 
