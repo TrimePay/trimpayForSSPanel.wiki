@@ -66,6 +66,7 @@
 
    ```php
    #Trimepay
+   $System_Config['payment_system']='Trimepay';
    $System_Config['trimepay_secret']='';           //AppSecret
    $System_Config['trimepay_appid']='';            //AppID
    ```
